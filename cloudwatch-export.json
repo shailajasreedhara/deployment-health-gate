@@ -1,0 +1,60 @@
+{
+  "MetricDataResults": [
+    {
+      "Id": "requests",
+      "StatusCode": "Complete",
+      "Timestamps": [
+        "2026-06-01T15:02:00Z",
+        "2026-06-01T15:01:00Z",
+        "2026-06-01T15:00:00Z"
+      ],
+      "Values": [
+        250,
+        230,
+        200
+      ]
+    },
+    {
+      "Id": "errors",
+      "StatusCode": "Complete",
+      "Timestamps": [
+        "2026-06-01T15:02:00Z",
+        "2026-06-01T15:01:00Z",
+        "2026-06-01T15:00:00Z"
+      ],
+      "Values": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "Id": "latency",
+      "StatusCode": "Complete",
+      "Timestamps": [
+        "2026-06-01T15:02:00Z",
+        "2026-06-01T15:01:00Z",
+        "2026-06-01T15:00:00Z"
+      ],
+      "Values": [
+        0.22,
+        0.205,
+        0.21
+      ]
+    },
+    {
+      "Id": "healthy_hosts",
+      "StatusCode": "Complete",
+      "Timestamps": [
+        "2026-06-01T15:02:00Z",
+        "2026-06-01T15:01:00Z",
+        "2026-06-01T15:00:00Z"
+      ],
+      "Values": [
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

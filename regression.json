@@ -1,0 +1,4 @@
+{"windows":[
+  {"requests":200,"errors":1,"p95_ms":210,"ready":true},
+  {"requests":230,"errors":19,"p95_ms":420,"ready":true}
+]}

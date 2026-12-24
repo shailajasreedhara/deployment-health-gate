@@ -1,0 +1,7 @@
+{
+  "max_error_rate": 0.01,
+  "max_p95_ms": 350,
+  "min_requests": 100,
+  "consecutive_healthy": 3,
+  "max_windows": 6
+}

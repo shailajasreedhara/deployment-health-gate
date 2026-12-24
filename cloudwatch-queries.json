@@ -1,0 +1,90 @@
+[
+  {
+    "Id": "requests",
+    "MetricStat": {
+      "Metric": {
+        "Namespace": "AWS/ApplicationELB",
+        "MetricName": "RequestCount",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": "app/example/0123456789abcdef"
+          },
+          {
+            "Name": "TargetGroup",
+            "Value": "targetgroup/example/0123456789abcdef"
+          }
+        ]
+      },
+      "Period": 60,
+      "Stat": "Sum"
+    },
+    "ReturnData": true
+  },
+  {
+    "Id": "errors",
+    "MetricStat": {
+      "Metric": {
+        "Namespace": "AWS/ApplicationELB",
+        "MetricName": "HTTPCode_Target_5XX_Count",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": "app/example/0123456789abcdef"
+          },
+          {
+            "Name": "TargetGroup",
+            "Value": "targetgroup/example/0123456789abcdef"
+          }
+        ]
+      },
+      "Period": 60,
+      "Stat": "Sum"
+    },
+    "ReturnData": true
+  },
+  {
+    "Id": "latency",
+    "MetricStat": {
+      "Metric": {
+        "Namespace": "AWS/ApplicationELB",
+        "MetricName": "TargetResponseTime",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": "app/example/0123456789abcdef"
+          },
+          {
+            "Name": "TargetGroup",
+            "Value": "targetgroup/example/0123456789abcdef"
+          }
+        ]
+      },
+      "Period": 60,
+      "Stat": "p95"
+    },
+    "ReturnData": true
+  },
+  {
+    "Id": "healthy_hosts",
+    "MetricStat": {
+      "Metric": {
+        "Namespace": "AWS/ApplicationELB",
+        "MetricName": "HealthyHostCount",
+        "Dimensions": [
+          {
+            "Name": "LoadBalancer",
+            "Value": "app/example/0123456789abcdef"
+          },
+          {
+            "Name": "TargetGroup",
+            "Value": "targetgroup/example/0123456789abcdef"
+          }
+        ]
+      },
+      "Period": 60,
+      "Stat": "Minimum"
+    },
+    "ReturnData": true
+  }
+]
